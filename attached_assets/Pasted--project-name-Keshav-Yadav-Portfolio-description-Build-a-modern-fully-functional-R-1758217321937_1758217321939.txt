@@ -1,0 +1,293 @@
+{
+  "project_name": "Keshav Yadav Portfolio",
+  "description": "Build a modern, fully functional ReactJS portfolio with dark/light mode toggle, responsive design, and interactive components",
+  "tech_stack": {
+    "frontend": ["React.js", "Tailwind CSS", "Lucide React Icons"],
+    "styling": "Modern glassmorphism design with dark/light mode",
+    "state_management": "React Context API for theme management",
+    "animations": "CSS transitions and hover effects"
+  },
+  "personal_info": {
+    "name": "Keshav Yadav",
+    "title": "Full Stack Developer & Computer Science Student",
+    "location": "Lovely Professional University",
+    "phone": "+917508794201",
+    "email": "kesavyadav992@gmail.com",
+    "linkedin": "linkedin.com/in/keshavyadav5",
+    "github": "github.com/keshavyadav5",
+    "portfolio": "keshavyadavportfolio.netlify.app",
+    "tagline": "Building scalable web applications with MERN stack expertise",
+    "bio": "Computer Science student at Lovely Professional University with expertise in MERN stack and Django. Experienced in building responsive web apps, REST APIs, and authentication systems. Strong problem-solving abilities with internship experience in frontend development and API integration."
+  },
+  "features_required": [
+    "Dark/Light mode toggle with smooth transitions",
+    "Fully responsive design for all devices",
+    "Modern glassmorphism UI design",
+    "Smooth scrolling navigation",
+    "Interactive skill progress bars",
+    "Project cards with hover effects",
+    "Contact form with validation",
+    "Typing animation for hero section",
+    "Particle background effects",
+    "Mobile-first responsive navigation"
+  ],
+  "pages_structure": {
+    "single_page_app": true,
+    "sections": [
+      {
+        "name": "Header/Navigation",
+        "components": ["Logo", "Navigation Menu", "Theme Toggle", "Mobile Menu"]
+      },
+      {
+        "name": "Hero Section",
+        "components": ["Typing Animation", "Profile Image", "Social Links", "CTA Buttons"]
+      },
+      {
+        "name": "About Section",
+        "components": ["Personal Info", "Education Details", "Current Status"]
+      },
+      {
+        "name": "Skills Section",
+        "components": ["Skill Categories", "Progress Bars", "Certification Badges"]
+      },
+      {
+        "name": "Projects Section",
+        "components": ["Project Cards", "Technology Tags", "Live Demo Links", "GitHub Links"]
+      },
+      {
+        "name": "Experience Section",
+        "components": ["Work Timeline", "Internship Details", "Achievements"]
+      },
+      {
+        "name": "Certifications Section",
+        "components": ["Certification Cards", "Badge Display", "Verification Links"]
+      },
+      {
+        "name": "Contact Section",
+        "components": ["Contact Form", "Contact Info", "Location Map"]
+      },
+      {
+        "name": "Footer",
+        "components": ["Copyright", "Social Links", "Back to Top"]
+      }
+    ]
+  },
+  "education": {
+    "degree": "Bachelor of Technology - BTech",
+    "major": "Computer Science",
+    "university": "Lovely Professional University",
+    "duration": "Aug 2022 - Present",
+    "cgpa": "7.19"
+  },
+  "technical_skills": {
+    "languages": ["C/C++", "Java", "Python", "JavaScript (ES6+)"],
+    "frontend": ["HTML", "CSS", "React.js", "Next.js", "Tailwind CSS"],
+    "backend": ["Node.js", "Express.js", "Django"],
+    "databases": ["MongoDB", "MySQL"],
+    "tools": ["Git", "VS Code", "IntelliJ"]
+  },
+  "projects": [
+    {
+      "name": "xStore – Full-Stack E-Commerce Platform",
+      "tech_stack": ["MongoDB", "Express.js", "React.js", "Node.js"],
+      "description": "Built a full-stack e-commerce app using MERN stack with complete product, user, and order management system.",
+      "features": [
+        "REST APIs for product, user, and order management",
+        "Responsive React UI with product listing, cart, and checkout",
+        "Optimized MongoDB schemas for scalable data operations",
+        "JWT authentication, validation, and error handling",
+        "State management with Context API/Redux"
+      ],
+      "github_link": "github.com/keshavyadav5",
+      "live_demo": "demo-link"
+    },
+    {
+      "name": "My Blog – MERN Blogging Platform",
+      "tech_stack": ["MongoDB", "Express.js", "React.js", "Node.js", "Tailwind CSS"],
+      "description": "Built a comprehensive blogging platform with user authentication and rich text editing capabilities.",
+      "features": [
+        "User authentication and authorization for secure access",
+        "RESTful APIs for seamless communication",
+        "Rich text editor for post creation and editing",
+        "Optimized MongoDB queries for improved performance",
+        "State management with Context API/Redux"
+      ],
+      "github_link": "github.com/keshavyadav5",
+      "live_demo": "demo-link"
+    }
+  ],
+  "work_experience": [
+    {
+      "position": "Frontend Developer",
+      "type": "Intern",
+      "company": "Enliven Technologies Pvt. Ltd",
+      "duration": "Nov 2024 - May 2025",
+      "responsibilities": [
+        "Built interactive charts and dashboards by integrating APIs for data visualization",
+        "Managed application state with state management libraries for responsive UIs",
+        "Collaborated with teams to implement UI/UX designs, ensuring user-friendly solutions",
+        "Maintained code integrity using version control systems for seamless collaboration"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "MongoDB Certification",
+      "issuer": "MongoDB",
+      "description": "Expertise in schema design, indexing, aggregation, and replication. CRUD operations and advanced queries optimization.",
+      "skills": ["Schema Design", "Indexing", "Aggregation", "Replication", "Performance Optimization"]
+    },
+    {
+      "name": "React.js Development",
+      "issuer": "LinkedIn",
+      "description": "Built dynamic, responsive user interfaces with React.js. State management and performance optimization.",
+      "skills": ["React.js", "Context API", "Redux", "Lifecycle Methods", "Hooks", "Performance Optimization"]
+    }
+  ],
+  "design_requirements": {
+    "color_scheme": {
+      "light_mode": {
+        "primary": "#3B82F6",
+        "secondary": "#10B981",
+        "background": "#FFFFFF",
+        "surface": "#F8FAFC",
+        "text_primary": "#1F2937",
+        "text_secondary": "#6B7280",
+        "accent": "#F59E0B"
+      },
+      "dark_mode": {
+        "primary": "#60A5FA",
+        "secondary": "#34D399",
+        "background": "#0F172A",
+        "surface": "#1E293B",
+        "text_primary": "#F1F5F9",
+        "text_secondary": "#CBD5E1",
+        "accent": "#FBBF24"
+      }
+    },
+    "typography": {
+      "primary_font": "Inter",
+      "heading_font": "Poppins",
+      "code_font": "Fira Code"
+    },
+    "effects": {
+      "glassmorphism": true,
+      "gradient_backgrounds": true,
+      "hover_animations": true,
+      "loading_animations": true,
+      "particle_effects": true
+    }
+  },
+  "components_to_build": [
+    {
+      "name": "ThemeProvider",
+      "purpose": "Context provider for dark/light mode state management",
+      "features": ["Theme toggle", "Persistent theme storage", "System preference detection"]
+    },
+    {
+      "name": "Navigation",
+      "purpose": "Responsive navigation with mobile menu",
+      "features": ["Smooth scroll", "Active section highlighting", "Mobile hamburger menu"]
+    },
+    {
+      "name": "HeroSection",
+      "purpose": "Landing section with typing animation",
+      "features": ["Typing effect", "Profile image", "CTA buttons", "Particle background"]
+    },
+    {
+      "name": "SkillCard",
+      "purpose": "Individual skill display with progress",
+      "features": ["Animated progress bars", "Skill level indicators", "Category grouping"]
+    },
+    {
+      "name": "ProjectCard",
+      "purpose": "Project showcase with interactive elements",
+      "features": ["Image carousel", "Tech stack tags", "Hover effects", "Demo links"]
+    },
+    {
+      "name": "ContactForm",
+      "purpose": "Functional contact form with validation",
+      "features": ["Form validation", "Success/error states", "Email integration (EmailJS)"]
+    },
+    {
+      "name": "Timeline",
+      "purpose": "Experience and education timeline",
+      "features": ["Vertical timeline", "Interactive markers", "Expandable details"]
+    },
+    {
+      "name": "CertificationBadge",
+      "purpose": "Certification display with verification",
+      "features": ["Badge design", "Hover details", "Verification links"]
+    }
+  ],
+  "functionality_requirements": [
+    "Implement React Context for theme management",
+    "Add smooth scrolling between sections",
+    "Create responsive design for mobile, tablet, and desktop",
+    "Add loading states and animations",
+    "Implement form validation for contact form",
+    "Add typing animation for hero section",
+    "Create interactive skill progress bars",
+    "Add hover effects and transitions",
+    "Implement lazy loading for images",
+    "Add scroll-to-top functionality"
+  ],
+  "performance_requirements": [
+    "Optimize images with lazy loading",
+    "Minimize bundle size",
+    "Implement code splitting",
+    "Add loading states",
+    "Optimize re-renders with React.memo",
+    "Use efficient CSS animations"
+  ],
+  "accessibility_requirements": [
+    "Semantic HTML structure",
+    "Proper ARIA labels",
+    "Keyboard navigation support",
+    "High contrast mode support",
+    "Screen reader compatibility",
+    "Focus management"
+  ],
+  "deployment_instructions": {
+    "platform": "Netlify",
+    "build_command": "npm run build",
+    "deployment_folder": "build",
+    "environment_variables": ["REACT_APP_EMAIL_SERVICE_ID", "REACT_APP_EMAIL_TEMPLATE_ID"],
+    "custom_domain": "keshavyadavportfolio.netlify.app"
+  },
+  "additional_libraries": [
+    "react-type-animation",
+    "framer-motion",
+    "react-intersection-observer",
+    "react-particles",
+    "emailjs-com",
+    "react-scroll"
+  ],
+  "file_structure": {
+    "src/": {
+      "components/": [
+        "Header/Navigation.jsx",
+        "Hero/HeroSection.jsx",
+        "About/AboutSection.jsx",
+        "Skills/SkillsSection.jsx",
+        "Projects/ProjectsSection.jsx",
+        "Experience/ExperienceSection.jsx",
+        "Certifications/CertificationsSection.jsx",
+        "Contact/ContactSection.jsx",
+        "Footer/Footer.jsx",
+        "UI/ThemeToggle.jsx",
+        "UI/LoadingSpinner.jsx"
+      ],
+      "contexts/": ["ThemeContext.jsx"],
+      "hooks/": ["useIntersectionObserver.jsx", "useLocalStorage.jsx"],
+      "utils/": ["constants.jsx", "helpers.jsx"],
+      "styles/": ["globals.css", "components.css"]
+    }
+  },
+  "responsive_breakpoints": {
+    "mobile": "320px - 768px",
+    "tablet": "768px - 1024px",
+    "desktop": "1024px+",
+    "large_desktop": "1440px+"
+  }
+}
