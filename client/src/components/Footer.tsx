@@ -6,10 +6,10 @@ export default function Footer() {
   const { isVisible, scrollToTop } = useScrollToTop();
 
   return (
-    <footer className="py-8 bg-muted/50 border-t border-border">
+    <footer className="py-8 bg-muted/50 border-t border-border transition-all duration-300">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row items-center justify-between">
-          <div className="mb-4 md:mb-0">
+          <div className="mb-4 md:mb-0 text-center">
             <p className="text-muted-foreground">
               &copy; 2024 {PERSONAL_INFO.name}. All rights reserved.
             </p>

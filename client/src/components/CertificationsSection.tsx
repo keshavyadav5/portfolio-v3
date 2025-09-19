@@ -50,7 +50,7 @@ export default function CertificationsSection() {
               return (
                 <div 
                   key={index} 
-                  className="glass rounded-xl p-6 relative overflow-hidden"
+                  className="glass rounded-xl p-6 relative overflow-hidden dark:bg-slate-900 transition-all duration-300"
                   data-testid={`certification-card-${index}`}
                 >
                   <div className={`absolute top-0 right-0 w-20 h-20 ${colors.bg} rounded-bl-full`}></div>

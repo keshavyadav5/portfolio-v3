@@ -1,9 +1,19 @@
 import { useTypingAnimation } from '@/hooks/useTypingAnimation';
 import { PERSONAL_INFO, TYPING_TEXTS } from '@/utils/constants';
 import { Download, Eye, Linkedin, Github, Mail, Phone } from 'lucide-react';
+import resume from './resume.pdf'
 
 export default function HeroSection() {
   const typingText = useTypingAnimation(TYPING_TEXTS);
+
+   const handleDownloadResume = () => {
+    const link = document.createElement("a");
+    link.href = resume;
+    link.setAttribute("download", "Keshav_Resume.pdf");
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
 
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
@@ -14,8 +24,8 @@ export default function HeroSection() {
           {/* Profile Image */}
           <div className="mb-8">
             <img
-              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=400"
-              alt="Keshav Yadav Profile Photo"
+              src="https://res.cloudinary.com/dlecrzota/image/upload/v1754036527/keshav.jpg"
+              alt="Keshav Kumar Yadav"
               className="w-32 h-32 md:w-40 md:h-40 rounded-full mx-auto glass p-2 animate-float object-cover"
               data-testid="profile-image"
             />
@@ -39,8 +49,9 @@ export default function HeroSection() {
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
             <button
-              className="px-8 py-3 bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-medium transition-all transform hover:scale-105 glass flex items-center gap-2"
+              className="px-8 py-3 bg-primary border border-primary text-white hover:bg-white hover:text-primary rounded-full font-medium transition-all transform hover:scale-105 flex items-center gap-2"
               data-testid="button-download-resume"
+              onClick={handleDownloadResume}
             >
               <Download className="h-4 w-4" />
               Download Resume

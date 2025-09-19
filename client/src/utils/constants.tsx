@@ -1,7 +1,7 @@
 export const PERSONAL_INFO = {
-  name: "Keshav Yadav",
+  name: "Keshav Kumar Yadav",
   title: "Full Stack Developer & Computer Science Student",
-  location: "Lovely Professional University",
+  location: "Jalandhar, Punjab",
   phone: "+917508794201",
   email: "kesavyadav992@gmail.com",
   linkedin: "https://linkedin.com/in/keshavyadav5",
@@ -30,7 +30,7 @@ export const TECHNICAL_SKILLS = {
 export const PROJECTS = [
   {
     name: "xStore – Full-Stack E-Commerce Platform",
-    techStack: ["MongoDB", "Express.js", "React.js", "Node.js"],
+    techStack: ['React', 'Node.js', 'MongoDB', 'Express', 'JWT', 'Tailwind CSS'],
     description: "Built a full-stack e-commerce app using MERN stack with complete product, user, and order management system.",
     features: [
       "REST APIs for product, user, and order management",
@@ -39,14 +39,14 @@ export const PROJECTS = [
       "JWT authentication, validation, and error handling",
       "State management with Context API/Redux"
     ],
-    githubLink: "https://github.com/keshavyadav5",
-    liveDemo: "#",
+    githubLink: 'https://github.com/keshavyadav5/xstore',
+    liveDemo: 'https://github.com/keshavyadav5/xstore',
     image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
     gradient: "from-primary/20 to-secondary/20"
   },
   {
     name: "My Blog – MERN Blogging Platform",
-    techStack: ["MongoDB", "Express.js", "React.js", "Node.js", "Tailwind CSS"],
+    techStack: ['React', 'Node.js', 'MongoDB', 'Express', 'Rich Text Editor', 'Context API'],
     description: "Built a comprehensive blogging platform with user authentication and rich text editing capabilities.",
     features: [
       "User authentication and authorization for secure access",
@@ -55,9 +55,9 @@ export const PROJECTS = [
       "Optimized MongoDB queries for improved performance",
       "State management with Context API/Redux"
     ],
-    githubLink: "https://github.com/keshavyadav5",
-    liveDemo: "#",
-    image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+    githubLink: 'http://github.com/keshavyadav5/my-Blog',
+    liveDemo: 'https://keshavblog.netlify.app/',
+    image: "https://res.cloudinary.com/dlecrzota/image/upload/v1754036527/djspd76ryz55tfwxvgon",
     gradient: "from-secondary/20 to-accent/20"
   }
 ];
